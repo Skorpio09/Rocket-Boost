@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: db3c0395ab925cec0a989b5f66e68cff
+  - enabled: 1
+    path: Assets/Scenes/Fuel Pumps.unity
+    guid: 9d957c263e21916188d8c80d8dbb9d63
+  - enabled: 1
+    path: Assets/Scenes/GameScene.unity
+    guid: 95031a077bde63ef092fe3fa0f4f06c4
+  - enabled: 1
+    path: Assets/Scenes/CrashSide.unity
+    guid: 3cbcb7b720a02965aaccdf2859c88cfb
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
